@@ -4,6 +4,7 @@
 ### 个人简介
 
 - 姓名：**王诚强** · whitefirer
+- 网名：whitefirer、mortywang、strcat、一只流浪猫、赛博猫想吃鱼
 - 🔭 [Aeraki Mesh](https://github.com/aeraki-mesh/aeraki) Maintainer，现独立研发，深耕 *`云原生`* 与 *`AI 工程化`*——服务网格、Agent 编排、全链路 RCA
 - 🌱 经历三次范式迁移：物理机 → 云原生 → AI 工程化，每次都在团队里扮演推动者
 - 💬 欢迎探讨 *`服务网格`*、*`Agent 工程`*、*`架构设计`*，乃至一切 *`有趣的技术`*
