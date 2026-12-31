@@ -2,8 +2,9 @@
     xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
     xmlns:xhtml="http://www.w3.org/1999/xhtml"
     ><url>
-            <loc>https://whitefirer.org/tags/ai/</loc><lastmod>2026-12-27T22:08:08&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
-            <loc>https://whitefirer.org/categories/</loc><lastmod>2026-12-27T22:08:08&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
+            <loc>https://whitefirer.org/tags/2026/</loc><lastmod>2027-01-01T00:33:24&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>https://whitefirer.org/tags/ai/</loc><lastmod>2027-01-01T00:33:24&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>https://whitefirer.org/categories/</loc><lastmod>2027-01-01T00:33:24&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
                         rel="alternate"
                         hreflang="en"
                         href="https://whitefirer.org/en/categories/"
@@ -12,7 +13,7 @@
                     hreflang="zh-cn"
                     href="https://whitefirer.org/categories/"
                     /></url><url>
-            <loc>https://whitefirer.org/posts/</loc><lastmod>2026-12-27T22:08:08&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
+            <loc>https://whitefirer.org/posts/</loc><lastmod>2027-01-01T00:33:24&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
                         rel="alternate"
                         hreflang="en"
                         href="https://whitefirer.org/en/posts/"
@@ -21,31 +22,7 @@
                     hreflang="zh-cn"
                     href="https://whitefirer.org/posts/"
                     /></url><url>
-            <loc>https://whitefirer.org/tags/</loc><lastmod>2026-12-27T22:08:08&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
-                        rel="alternate"
-                        hreflang="en"
-                        href="https://whitefirer.org/en/tags/"
-                        /><xhtml:link
-                    rel="alternate"
-                    hreflang="zh-cn"
-                    href="https://whitefirer.org/tags/"
-                    /></url><url>
-            <loc>https://whitefirer.org/tags/%E6%B0%91%E9%97%B4%E7%90%86%E8%AE%BA%E8%AF%8D%E5%85%B8/</loc><lastmod>2026-12-27T22:08:08&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
-            <loc>https://whitefirer.org/</loc><lastmod>2026-12-28T21:54:56&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
-                        rel="alternate"
-                        hreflang="en"
-                        href="https://whitefirer.org/en/"
-                        /><xhtml:link
-                    rel="alternate"
-                    hreflang="zh-cn"
-                    href="https://whitefirer.org/"
-                    /></url><url>
-            <loc>https://whitefirer.org/posts/2026/12/27/folk-theory-dictionary/</loc><lastmod>2026-12-27T22:08:08&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
-            <loc>https://whitefirer.org/tags/cloud/</loc><lastmod>2026-10-30T21:42:44&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>https://whitefirer.org/tags/cve/</loc><lastmod>2026-10-30T21:42:44&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>https://whitefirer.org/tags/php/</loc><lastmod>2026-10-30T21:42:44&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>https://whitefirer.org/tags/security/</loc><lastmod>2026-10-30T21:42:44&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>https://whitefirer.org/series/</loc><lastmod>2026-10-30T21:42:44&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority><xhtml:link
+            <loc>https://whitefirer.org/series/</loc><lastmod>2027-01-01T00:33:24&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
                         rel="alternate"
                         hreflang="en"
                         href="https://whitefirer.org/en/series/"
@@ -54,13 +31,38 @@
                     hreflang="zh-cn"
                     href="https://whitefirer.org/series/"
                     /></url><url>
+            <loc>https://whitefirer.org/tags/</loc><lastmod>2027-01-01T00:33:24&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
+                        rel="alternate"
+                        hreflang="en"
+                        href="https://whitefirer.org/en/tags/"
+                        /><xhtml:link
+                    rel="alternate"
+                    hreflang="zh-cn"
+                    href="https://whitefirer.org/tags/"
+                    /></url><url>
+            <loc>https://whitefirer.org/tags/thoughts/</loc><lastmod>2027-01-01T00:33:24&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>https://whitefirer.org/</loc><lastmod>2027-01-01T00:33:24&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
+                        rel="alternate"
+                        hreflang="en"
+                        href="https://whitefirer.org/en/"
+                        /><xhtml:link
+                    rel="alternate"
+                    hreflang="zh-cn"
+                    href="https://whitefirer.org/"
+                    /></url><url>
+            <loc>https://whitefirer.org/posts/2026/12/31/my-ai-2026/</loc><lastmod>2027-01-01T00:33:24&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>https://whitefirer.org/tags/%E6%B0%91%E9%97%B4%E7%90%86%E8%AE%BA%E8%AF%8D%E5%85%B8/</loc><lastmod>2026-12-27T22:08:08&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>https://whitefirer.org/posts/2026/12/27/folk-theory-dictionary/</loc><lastmod>2026-12-27T22:08:08&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>https://whitefirer.org/tags/cloud/</loc><lastmod>2026-10-30T21:42:44&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>https://whitefirer.org/tags/cve/</loc><lastmod>2026-10-30T21:42:44&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>https://whitefirer.org/tags/php/</loc><lastmod>2026-10-30T21:42:44&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>https://whitefirer.org/tags/security/</loc><lastmod>2026-10-30T21:42:44&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>https://whitefirer.org/tags/supply-chain/</loc><lastmod>2026-10-30T21:42:44&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>https://whitefirer.org/tags/vulnerability/</loc><lastmod>2026-10-30T21:42:44&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>https://whitefirer.org/posts/2026/10/22/beyond-patches/</loc><lastmod>2026-10-30T21:42:44&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>https://whitefirer.org/tags/customization/</loc><lastmod>2026-08-29T10:10:13&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>https://whitefirer.org/tags/education/</loc><lastmod>2026-08-29T10:10:13&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>https://whitefirer.org/tags/low-code/</loc><lastmod>2026-08-29T10:10:13&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>https://whitefirer.org/tags/thoughts/</loc><lastmod>2026-08-29T10:10:13&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>https://whitefirer.org/posts/2026/08/29/big-customization-era/</loc><lastmod>2026-08-29T10:10:13&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>https://whitefirer.org/posts/2026/08/26/qwen-glm-flash-price-war/</loc><lastmod>2026-08-27T01:44:40&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>https://whitefirer.org/tags/deepseek/</loc><lastmod>2026-10-22T23:58:50&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>

@@ -5,6 +5,14 @@
         <description>AI 杂谈 - series - 赛博闲谭-whitefirer</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>whitefirer@gmail.com (whitefirer)</managingEditor>
             <webMaster>whitefirer@gmail.com (whitefirer)</webMaster><copyright>2022©️whitefirer</copyright><atom:link href="https://whitefirer.org/series/ai-zatan/" rel="self" type="application/rss+xml" /><item>
+    <title>顺势而为，躬身入局：我与AI的2026</title>
+    <link>https://whitefirer.org/posts/2026/12/31/my-ai-2026/</link>
+    <pubDate>Thu, 31 Dec 2026 23:45:00 &#43;0800</pubDate>
+    <author>whitefirer</author>
+    <guid>https://whitefirer.org/posts/2026/12/31/my-ai-2026/</guid>
+    <description><![CDATA[“我们手头只有零碎信息，但可以确定的是：21世纪初，全人类曾欢聚一堂，庆祝我们孕育了人工智能。” ——《黑客帝国》1999 “人们曾希望把思考交]]></description>
+</item>
+<item>
     <title>补丁之外：AI 时代怎么守？我亲历的四次安全事件早就给出了答案</title>
     <link>https://whitefirer.org/posts/2026/10/22/beyond-patches/</link>
     <pubDate>Thu, 22 Oct 2026 20:30:00 &#43;0800</pubDate>
@@ -75,14 +83,6 @@
     <author>whitefirer</author>
     <guid>https://whitefirer.org/posts/2026/05/09/ai-wont-ask-first-question/</guid>
     <description><![CDATA[假设现在是凌晨两点。你盯着屏幕上 AI 刚生成的几百行代码，功能跑通了，测试也绿了，但你心里清楚一件事——这段代码之所以存在，是因为你问了一个问题]]></description>
-</item>
-<item>
-    <title>也谈谈 AI 编程</title>
-    <link>https://whitefirer.org/posts/2026/04/13/ai-programming-thoughts/</link>
-    <pubDate>Mon, 13 Apr 2026 22:17:43 &#43;0800</pubDate>
-    <author>whitefirer</author>
-    <guid>https://whitefirer.org/posts/2026/04/13/ai-programming-thoughts/</guid>
-    <description><![CDATA[使用 AI 编程已经有一段时间了，从最初的代码补全，到辅助编程，再到完全由 AI 生成代码——体验和感受都和以往大不相同。 从恐惧到接纳 起初，我还会调侃 AI]]></description>
 </item>
 </channel>
 </rss>
